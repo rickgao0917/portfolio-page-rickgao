@@ -1,0 +1,19 @@
+# Rick Gao
+
+> Personal site of Rick Gao, CEO and co-founder of Alkera AI, a Y Combinator backed startup revolutionizing enterprise data work. Based in San Francisco, CA.
+
+## Links
+
+- [Website](https://rickgao.dev/): Education and experience
+- [Alkera AI](https://alkera.ai): Rick's company
+- [GitHub](https://github.com/rickgao0917)
+- [LinkedIn](https://linkedin.com/in/rgao09)
+- [X](https://x.com/stochasticClown)
+
+## Summary
+
+- Current: CEO at Alkera AI (May 2026 - present), San Francisco, CA
+- Previous: SWE at Verition Fund Management LLC (May 2024 - May 2026), New York, NY. Embedded software engineer for treasury operations.
+- Previous: Undergraduate Researcher at Gerstein Laboratory, Yale University (Jan. 2023 - May 2024). Computational biology and deep learning research.
+- Previous: Technical Project Management Intern at Tiger College Advising Team (May 2023 - Aug. 2023)
+- Education: Yale University, B.S. in Computer Science (Aug. 2022 -), on leave
