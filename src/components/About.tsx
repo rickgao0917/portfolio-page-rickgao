@@ -9,9 +9,16 @@ const About = () => {
         </h2>
 
         <div className="col-span-12 lg:col-span-9">
-          <p className="text-2xl md:text-3xl font-light text-gray-900">Yale University</p>
-          <p className="mt-2 text-gray-600">B.S. in Computer Science, on leave</p>
-          <p className="mt-1 text-sm text-gray-400">Aug. 2022 - </p>
+          <div className="grid grid-cols-12 gap-x-6 gap-y-1">
+            <p className="col-span-12 md:col-span-3 text-sm text-gray-400 md:pt-1">Aug. 2022 -</p>
+            <div className="col-span-12 md:col-span-9">
+              <h3 className="text-xl text-gray-900">Yale University</h3>
+              <p className="mt-1 text-gray-600">
+                B.S. in Computer Science
+                <span className="text-gray-400"> · On leave</span>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
