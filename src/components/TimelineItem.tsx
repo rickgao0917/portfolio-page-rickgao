@@ -7,21 +7,15 @@ interface TimelineItemProps {
 
 const TimelineItem: React.FC<TimelineItemProps> = ({ item }) => {
   return (
-    <div className="bg-white rounded-lg border border-gray-100 shadow-sm p-4 sm:p-6">
-      <div className="flex flex-col-reverse sm:flex-row sm:items-start sm:justify-between gap-3">
-        <div className="flex-1 min-w-0">
-          <h3 className="text-base sm:text-lg font-semibold text-gray-900 break-words mb-2">
-            {item.title}
-          </h3>
-          {item.type === 'experience' && (
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-2">
-              <span className="text-gray-700 font-medium">{item.company}</span>
-              <span className="text-sm text-gray-500">{item.location}</span>
-            </div>
-          )}
-          <p className="text-gray-600 text-sm leading-relaxed">{item.description}</p>
-        </div>
-        <span className="text-sm text-gray-500 flex-shrink-0 sm:ml-6">{item.period}</span>
+    <div className="grid grid-cols-12 gap-x-6 gap-y-1">
+      <p className="col-span-12 md:col-span-3 text-sm text-gray-400 md:pt-1">{item.period}</p>
+      <div className="col-span-12 md:col-span-9">
+        <h3 className="text-xl text-gray-900">{item.title}</h3>
+        <p className="mt-1 text-gray-600">
+          {item.company}
+          {item.location && <span className="text-gray-400"> · {item.location}</span>}
+        </p>
+        <p className="mt-3 text-sm text-gray-500 leading-relaxed max-w-2xl">{item.description}</p>
       </div>
     </div>
   );
